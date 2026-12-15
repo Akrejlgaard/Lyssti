@@ -1,0 +1,6 @@
+{
+  "name": "Lyssti",
+  "description": "Et åbent opdagelsesspil med skjult algoritmisk og logisk matematik samt et valgfrit Fagplan-spejl til oplæg om den nye fagplan for matematik i grundskolen (juni 2026).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
